@@ -92,7 +92,7 @@ if (errors.length > 0) {
 }
 
 const plugins = entries
-  .map(({ $schema: _, ...entry }) => entry)
+  .map(({ $schema: _, screenshotUrls = [], ...entry }) => ({ ...entry, screenshotUrls }))
   .sort((a, b) => a.id.localeCompare(b.id));
 // `generatedAt` is the newest publishedAt in the catalog, so a rebuild is byte-identical and the
 // published index.json can be compared byte-for-byte against a local build.
