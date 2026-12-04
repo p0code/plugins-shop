@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "discord-presence",
+  "name": "Discord presence",
+  "description": "Shows what your agents are doing on your Discord profile: the model, whether it is working or waiting for you, and the project name.",
+  "author": {
+    "name": "p0code",
+    "url": "https://github.com/p0code"
+  },
+  "repoUrl": "https://github.com/p0code/discord-presence",
+  "license": "MIT",
+  "categories": [
+    "community"
+  ],
+  "tags": [
+    "discord",
+    "presence"
+  ],
+  "latestVersion": "0.1.0",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "bundleUrl": "https://p0code.github.io/plugins-shop/bundles/discord-presence-0.1.0.tgz",
+      "sha256": "c88b996d0650eaf0bf0e20851c200fdfd128a8f9aed1a25617bcbf26877eb486",
+      "apiVersion": 1,
+      "capabilities": [
+        "network:outbound",
+        "orchestration:read-activity"
+      ],
+      "sizeBytes": 218706,
+      "publishedAt": "2026-12-04T02:34:05.366Z"
+    }
+  ],
+  "source": "official",
+  "verified": true,
+  "longDescription": "Shows the model your agent is using, whether it is working or waiting for you, and the project name on your Discord profile. Needs your own Discord application ID and the Discord app on the same machine as the server. Desktop installs need a p0code build newer than 0.2.7-nightly.20261204.8."
+}
