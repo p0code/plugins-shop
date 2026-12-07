@@ -16,7 +16,7 @@
     "discord",
     "presence"
   ],
-  "latestVersion": "0.1.0",
+  "latestVersion": "0.1.1",
   "versions": [
     {
       "version": "0.1.0",
@@ -29,9 +29,22 @@
       ],
       "sizeBytes": 218706,
       "publishedAt": "2026-12-04T02:34:05.366Z"
+    },
+    {
+      "version": "0.1.1",
+      "bundleUrl": "https://p0code.github.io/plugins-shop/bundles/discord-presence-0.1.1.tgz",
+      "sha256": "8ab39efdac185ae2240aaf59e02c1ba6fa80c19a111dab4e8d17cf43c7a03a53",
+      "apiVersion": 1,
+      "capabilities": [
+        "network:outbound",
+        "orchestration:read-activity"
+      ],
+      "sizeBytes": 219268,
+      "publishedAt": "2026-12-07T12:35:22.543Z",
+      "releaseNotesUrl": "https://github.com/p0code/discord-presence/commit/6ceb8db85f95d17d1facfda397b9ee460456605a"
     }
   ],
   "source": "official",
   "verified": true,
-  "longDescription": "Shows the model your agent is using, whether it is working or waiting for you, and the project name on your Discord profile. Needs your own Discord application ID and the Discord app on the same machine as the server. Desktop installs need a p0code build newer than 0.2.7-nightly.20261204.8."
+  "longDescription": "Shows the model your agent is using, whether it is working or waiting for you, and the project name on your Discord profile. Works without setup (set your own Discord application ID in config.json to change the name shown). Needs the Discord app running on the same machine as the server. Desktop installs need a p0code build newer than 0.2.7-nightly.20261204.8."
 }
