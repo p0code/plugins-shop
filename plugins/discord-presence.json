@@ -16,7 +16,7 @@
     "discord",
     "presence"
   ],
-  "latestVersion": "0.1.3",
+  "latestVersion": "0.1.4",
   "versions": [
     {
       "version": "0.1.0",
@@ -68,6 +68,19 @@
       "sizeBytes": 219535,
       "publishedAt": "2026-12-07T13:00:11.447Z",
       "releaseNotesUrl": "https://github.com/p0code/discord-presence/commit/e32d79b917c3df02d875f000b8f6e949c241b4b4"
+    },
+    {
+      "version": "0.1.4",
+      "bundleUrl": "https://p0code.github.io/plugins-shop/bundles/discord-presence-0.1.4.tgz",
+      "sha256": "b93ee02320a148eabdb60a503724bd609275062fcfb2e839cc902f0d2fbc0b32",
+      "apiVersion": 1,
+      "capabilities": [
+        "network:outbound",
+        "orchestration:read-activity"
+      ],
+      "sizeBytes": 219729,
+      "publishedAt": "2026-12-07T13:30:17.955Z",
+      "releaseNotesUrl": "https://github.com/p0code/discord-presence/commit/c7bb8554b220140c8130b2c88e3db6ebb74e7fa9"
     }
   ],
   "source": "official",
