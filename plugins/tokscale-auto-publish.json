@@ -17,7 +17,7 @@
     "leaderboard",
     "usage"
   ],
-  "latestVersion": "0.1.1",
+  "latestVersion": "0.1.2",
   "versions": [
     {
       "version": "0.1.0",
@@ -41,6 +41,19 @@
       ],
       "sizeBytes": 7830,
       "publishedAt": "2026-11-26T19:05:09.559Z"
+    },
+    {
+      "version": "0.1.2",
+      "bundleUrl": "https://github.com/p0code/tokscale-auto-publish-plugin/releases/download/v0.1.2/tokscale-auto-publish-0.1.2.tgz",
+      "sha256": "c3465d35abd975f07806dc18038003e5984ffafbecdcc6b1adc3d5f8b6a3e1bd",
+      "apiVersion": 1,
+      "capabilities": [
+        "network:outbound",
+        "usage:read"
+      ],
+      "sizeBytes": 391486,
+      "publishedAt": "2026-12-10T03:27:25.275Z",
+      "releaseNotesUrl": "https://github.com/p0code/tokscale-auto-publish-plugin/releases/tag/v0.1.2"
     }
   ],
   "source": "official",
