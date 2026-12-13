@@ -2,7 +2,7 @@
   "$schema": "../schema/plugin.schema.json",
   "id": "discord-presence",
   "name": "Discord presence",
-  "description": "Shows what your agents are doing on your Discord profile: the model, whether it is working or waiting for you, and the project name.",
+  "description": "Shows what your agents are doing on your Discord profile: the model, whether agents are working or need input, and the project name.",
   "author": {
     "name": "p0code",
     "url": "https://github.com/p0code"
@@ -16,7 +16,7 @@
     "discord",
     "presence"
   ],
-  "latestVersion": "0.1.4",
+  "latestVersion": "0.1.5",
   "versions": [
     {
       "version": "0.1.0",
@@ -81,9 +81,22 @@
       "sizeBytes": 219729,
       "publishedAt": "2026-12-07T13:30:17.955Z",
       "releaseNotesUrl": "https://github.com/p0code/discord-presence/commit/c7bb8554b220140c8130b2c88e3db6ebb74e7fa9"
+    },
+    {
+      "version": "0.1.5",
+      "bundleUrl": "https://p0code.github.io/plugins-shop/bundles/discord-presence-0.1.5.tgz",
+      "sha256": "20d8a26ea6b0c75e6c782245b85dff46858fefecc013f43fd4af2c7aab56a13f",
+      "apiVersion": 1,
+      "capabilities": [
+        "network:outbound",
+        "orchestration:read-activity"
+      ],
+      "sizeBytes": 232926,
+      "publishedAt": "2026-12-13T04:27:49.198Z",
+      "releaseNotesUrl": "https://github.com/p0code/discord-presence/commit/1d0edd3a9313fa3070db3ef1d23f88120425a7dd"
     }
   ],
   "source": "official",
   "verified": true,
-  "longDescription": "Shows the model your agent is using, whether it is working or waiting for you, and the project name on your Discord profile. Works without setup (set your own Discord application ID in config.json to change the name shown). Needs the Discord app running on the same machine as the server. Desktop installs need a p0code build newer than 0.2.7-nightly.20261204.8."
+  "longDescription": "Shows the model your agent is using, whether agents are working or need input, and the project name on your Discord profile. Works without setup (set your own Discord application ID in config.json to change the name shown). Needs the Discord app running on the same machine as the server. Desktop installs need a p0code build newer than 0.2.7-nightly.20261204.8."
 }
