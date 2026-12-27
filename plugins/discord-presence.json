@@ -2,7 +2,7 @@
   "$schema": "../schema/plugin.schema.json",
   "id": "discord-presence",
   "name": "Discord presence",
-  "description": "Shows what your agents are doing on your Discord profile: the model, whether agents are working or need input, and the project name.",
+  "description": "Shows the model, working agents and subagents, and requests for input on Discord. Project names are hidden by default.",
   "author": {
     "name": "p0code",
     "url": "https://github.com/p0code"
@@ -16,7 +16,7 @@
     "discord",
     "presence"
   ],
-  "latestVersion": "0.1.5",
+  "latestVersion": "0.2.0",
   "versions": [
     {
       "version": "0.1.0",
@@ -94,6 +94,19 @@
       "sizeBytes": 232926,
       "publishedAt": "2026-12-13T04:27:49.198Z",
       "releaseNotesUrl": "https://github.com/p0code/discord-presence/commit/1d0edd3a9313fa3070db3ef1d23f88120425a7dd"
+    },
+    {
+      "version": "0.2.0",
+      "bundleUrl": "https://p0code.github.io/plugins-shop/bundles/discord-presence-0.2.0.tgz",
+      "sha256": "f3befb60d1ebbd1d12b7dfaceb67120ee494513f294861139101c20be1fd7604",
+      "apiVersion": 1,
+      "capabilities": [
+        "network:outbound",
+        "orchestration:read-activity"
+      ],
+      "sizeBytes": 175643,
+      "publishedAt": "2026-12-27T17:49:59.129Z",
+      "releaseNotesUrl": "https://github.com/p0code/discord-presence/pull/2"
     }
   ],
   "source": "official",
